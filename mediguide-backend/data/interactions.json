@@ -1,0 +1,42 @@
+[
+  {
+    "drugs": ["warfarin", "aspirin"],
+    "severity": "Major",
+    "explanation": "Using aspirin with warfarin can increase bleeding risk. A clinician should review dose, indication, and monitoring."
+  },
+  {
+    "drugs": ["warfarin", "ibuprofen"],
+    "severity": "Major",
+    "explanation": "Ibuprofen may increase bleeding risk when used with warfarin and can also irritate the stomach."
+  },
+  {
+    "drugs": ["lisinopril", "spironolactone"],
+    "severity": "Moderate",
+    "explanation": "This combination can increase potassium levels. Potassium and kidney function should be monitored."
+  },
+  {
+    "drugs": ["metformin", "furosemide"],
+    "severity": "Minor",
+    "explanation": "Furosemide may affect glucose control in some patients. Blood sugar monitoring is recommended."
+  },
+  {
+    "drugs": ["simvastatin", "clarithromycin"],
+    "severity": "Contraindicated",
+    "explanation": "Clarithromycin can greatly increase simvastatin levels and the risk of serious muscle injury."
+  },
+  {
+    "drugs": ["atorvastatin", "clarithromycin"],
+    "severity": "Major",
+    "explanation": "Clarithromycin can increase atorvastatin exposure and muscle toxicity risk. A temporary statin hold or alternative antibiotic may be needed."
+  },
+  {
+    "drugs": ["sildenafil", "nitroglycerin"],
+    "severity": "Contraindicated",
+    "explanation": "This combination can cause a dangerous drop in blood pressure and should not be used together."
+  },
+  {
+    "drugs": ["fluoxetine", "tramadol"],
+    "severity": "Major",
+    "explanation": "The combination can increase serotonin syndrome and seizure risk."
+  }
+]
